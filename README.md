@@ -1,42 +1,104 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1f6f43,100:3fb27f&height=140&text=Jahaziel%20Sison&fontSize=40&fontColor=ffffff&fontAlignY=42&desc=Full-stack%20Web%20%26%20Mobile%20Developer%20%C2%B7%20Philippines&descSize=16&descAlignY=72" alt="Jahaziel Sison, Full-stack Web & Mobile Developer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6f43,100:3fb27f&height=190&section=header&text=Jahaziel%20Sison&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20Web%20%26%20Mobile%20Developer%20%C2%B7%20Philippines&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Jahaziel Sison, Full-stack Web & Mobile Developer" />
 </p>
 
 <p align="center">
-  I build web and mobile apps with <b>maps</b>, <b>location data</b> and <b>AI</b>, apps that solve real local problems.
+  <a href="https://github.com/jajahaziels">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=3FB27F&center=true&vCenter=true&width=560&lines=I+build+apps+with+maps%2C+location+data+%26+AI;Angular+%C2%B7+Ionic+%C2%B7+Node.js+%C2%B7+PHP;Solving+real+local+problems+in+the+Philippines;Open+to+junior+developer+roles" alt="I build apps with maps, location data & AI" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Open%20to%20work-Junior%20Full--stack%20%C2%B7%20Web%20%C2%B7%20Mobile-1f6f43?style=for-the-badge&labelColor=0d1117" alt="Open to work" />
+  <img src="https://komarev.com/ghpvc/?username=jajahaziels&label=Profile%20views&color=3fb27f&style=for-the-badge" alt="Profile views" />
+  <a href="https://github.com/jajahaziels?tab=followers"><img src="https://img.shields.io/github/followers/jajahaziels?label=Followers&style=for-the-badge&color=3fb27f&labelColor=0d1117&logo=github" alt="Followers" /></a>
 </p>
 
 <br>
 
-## 🚀 Projects
+## 👋 About me
+
+```ts
+const jahaziel = {
+  role:      "Full-stack Web & Mobile Developer",
+  location:  "Philippines 🇵🇭",
+  focus:     ["maps & geolocation", "AI-powered features", "apps for local problems"],
+  stack:     { front: ["Angular", "Ionic", "TypeScript"], back: ["Node.js", "Express", "PHP"], data: ["MongoDB", "MySQL"] },
+  lookingFor:"Junior Full-stack / Web / Mobile roles",
+};
+```
+
+## 🚀 Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>📱 Lakby</h3>
       <p>A travel app for the Philippines. Find places on a map and let <b>AI plan your trip</b>.</p>
-      <p><sub>Angular · Ionic · Node.js · MongoDB · Google Maps · Claude AI</sub></p>
-      <p><sub><i>Team project · in progress</i></sub></p>
+      <p>
+        <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular" />
+        <img src="https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white" alt="Ionic" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/Google%20Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white" alt="Google Maps" />
+        <img src="https://img.shields.io/badge/Claude%20AI-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude AI" />
+      </p>
+      <sub>🟢 Team project · in progress</sub>
     </td>
     <td width="50%" valign="top">
       <h3>🏠 Tahanan</h3>
       <p>An apartment rental site that shows <b>flood zones and fault lines</b> on a map, so renters know the area is safe.</p>
-      <p><sub>PHP · MySQL · JavaScript · Bootstrap · Leaflet</sub></p>
-      <p><sub><i>Capstone project</i></sub></p>
+      <p>
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+        <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet" />
+      </p>
+      <sub>🎓 Capstone project</sub>
     </td>
   </tr>
 </table>
 
-<br>
+## 🛠️ Tech stack
 
-## 🛠️ Tech Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,angular,php,nodejs,express,mysql,mongodb,git,vscode&perline=13" alt="HTML, CSS, JavaScript, TypeScript, Bootstrap, Angular, PHP, Node.js, Express, MySQL, MongoDB, Git, VS Code" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,angular,php,nodejs,express,mysql,mongodb,git,github,vscode,figma&perline=8&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, Bootstrap, Angular, PHP, Node.js, Express, MySQL, MongoDB, Git, GitHub, VS Code, Figma" />
 </p>
 
-<br>
+## 📊 GitHub analytics
 
-## 🎯 Open to Work
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/analytics-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/analytics-light.svg" />
+    <img src="assets/analytics-dark.svg" width="100%" alt="Contribution analytics: total contributions, streaks, best day and weekly activity over the last 12 months" />
+  </picture>
+</p>
 
-Looking for **Junior Full-stack, Web or Mobile Developer** roles.
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=jajahaziels&hide_border=true&background=0d1117&ring=3fb27f&fire=3fb27f&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=3fb27f&sideLabels=8b949e&dates=8b949e&stroke=30363d" width="49%" alt="All-time contribution streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=jajahaziels&show_icons=true&hide_border=true&bg_color=0d1117&title_color=3fb27f&icon_color=3fb27f&text_color=e6edf3&include_all_commits=true&rank_icon=github&hide=stars&custom_title=Public%20GitHub%20stats" width="49%" alt="Public GitHub stats" />
+</p>
+
+<p align="center"><sub>Analytics card is generated by a GitHub Action every 12 hours and includes private-repo activity.</sub></p>
+
+## 🐍 Contribution graph
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg" />
+    <img src="assets/snake-dark.svg" width="100%" alt="A snake eating my contribution graph" />
+  </picture>
+</p>
+
+## 💬 Dev quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=false" alt="Random dev quote" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3fb27f,100:1f6f43&height=110&section=footer" width="100%" alt="" />
+</p>
