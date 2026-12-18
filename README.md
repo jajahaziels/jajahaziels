@@ -65,7 +65,7 @@ const jahaziel = {
 ## 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,angular,php,nodejs,express,mysql,mongodb,git,github,vscode,figma&perline=8&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, Bootstrap, Angular, PHP, Node.js, Express, MySQL, MongoDB, Git, GitHub, VS Code, Figma" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,bootstrap,angular,php,nodejs,express,mysql,mongodb,git,github,vscode,figma&perline=8&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, Python, Bootstrap, Angular, PHP, Node.js, Express, MySQL, MongoDB, Git, GitHub, VS Code, Figma" />
 </p>
 
 ## 📊 GitHub analytics
