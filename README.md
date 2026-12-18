@@ -90,7 +90,3 @@ const jahaziel = {
     <img src="https://raw.githubusercontent.com/jajahaziels/jajahaziels/bd00174007467c5b7a39e3a8b4daacdb9e374b3b/assets/snake-dark.svg" width="100%" alt="A snake eating my contribution graph" />
   </picture>
 </p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3fb27f,100:1f6f43&height=110&section=footer" width="100%" alt="" />
-</p>

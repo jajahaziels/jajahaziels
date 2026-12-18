@@ -1,4 +1,5 @@
-// Builds assets/hero-dark.svg and assets/hero-light.svg: a topographic header.
+// Builds assets/hero-dark.svg and assets/hero-light.svg: the profile header,
+// with an animated illustration of a girl coding on a laptop.
 // Text is pre-converted to outlines (Bricolage Grotesque, OFL) in hero-type.json
 // by hero-type.py, so it renders identically everywhere.
 import { mkdir, readFile, writeFile } from "node:fs/promises";
@@ -6,85 +7,121 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 const type = JSON.parse(await readFile(new URL("./hero-type.json", import.meta.url)));
 
 const THEMES = {
-  dark: { bg: "#0f2a20", line: "#24463a", index: "#3a6553", text: "#ece6d6", soft: "#9db8a7", pin: "#e8a33d", pinDot: "#0f2a20", border: "#1d3a2e" },
-  light: { bg: "#eef2ec", line: "#d3dfd6", index: "#a9c2b1", text: "#12301f", soft: "#4d6a5a", pin: "#c27f17", pinDot: "#eef2ec", border: "#d3dfd6" },
+  dark: { bg: "#0f2a20", blob: "#173a2c", desk: "#1d4334", deskEdge: "#2a5543", text: "#ece6d6", soft: "#9db8a7", accent: "#e8a33d", border: "#1d3a2e", glow: "#7fe0b0" },
+  light: { bg: "#eef2ec", blob: "#dde8e0", desk: "#cfdfd4", deskEdge: "#b8cdbf", text: "#12301f", soft: "#4d6a5a", accent: "#c27f17", border: "#d3dfd6", glow: "#3fb27f" },
 };
+const C = { skin: "#c98d64", skinShade: "#a96f4b", hair: "#2a1a15", hairHi: "#4a2e24", shirt: "#e8a33d", shirtShade: "#c9882a", laptop: "#ece6d6", laptopEdge: "#c9c2b0", mug: "#9db8a7", blush: "#e58f7a", glasses: "#2a1a15" };
 
 const W = 850, H = 280;
-const PEAK = { x: 704, y: 128 };
-const LEVELS = 24;
-
-// Closed, smooth contour ring around the peak.
-function ring(k) {
-  const n = 72, r0 = 10 + k * 15, pts = [];
-  for (let i = 0; i < n; i++) {
-    const a = (i / n) * Math.PI * 2;
-    const wob = 1 + 0.13 * Math.sin(3 * a + k * 0.33) + 0.07 * Math.sin(5 * a - k * 0.21 + 1) + 0.035 * Math.sin(9 * a + k * 0.5);
-    const r = r0 * wob;
-    pts.push([PEAK.x + Math.cos(a) * r * 1.55, PEAK.y + Math.sin(a) * r]);
-  }
-  // Catmull-Rom to cubic Bezier
-  let d = `M${pts[0][0].toFixed(1)},${pts[0][1].toFixed(1)}`;
-  for (let i = 0; i < n; i++) {
-    const p0 = pts[(i - 1 + n) % n], p1 = pts[i], p2 = pts[(i + 1) % n], p3 = pts[(i + 2) % n];
-    const c1 = [p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6];
-    const c2 = [p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6];
-    d += `C${c1[0].toFixed(1)},${c1[1].toFixed(1)} ${c2[0].toFixed(1)},${c2[1].toFixed(1)} ${p2[0].toFixed(1)},${p2[1].toFixed(1)}`;
-  }
-  return d + "Z";
-}
+const X = 680; // illustration centre
 
 const text = (key, x, y, fill) => `<path transform="translate(${x} ${y})" fill="${fill}" d="${type[key].d}"/>`;
 
-function render(t) {
-  const contours = Array.from({ length: LEVELS }, (_, i) => {
-    const k = i + 1, major = k % 5 === 0;
-    return `<path class="c" pathLength="1" style="animation-delay:${(i * 0.045).toFixed(2)}s" d="${ring(k)}" stroke="${major ? t.index : t.line}" stroke-width="${major ? 1.4 : 0.9}"/>`;
-  }).join("\n    ");
+function girl(t) {
+  return `
+  <circle cx="${X}" cy="150" r="118" fill="${t.blob}"/>
 
+  <!-- floating code symbols -->
+  <g class="float" style="animation-delay:0s"><text x="${X - 104}" y="92" class="sym" fill="${t.glow}">&lt;/&gt;</text></g>
+  <g class="float" style="animation-delay:1.3s"><text x="${X + 78}" y="80" class="sym" fill="${t.accent}">{ }</text></g>
+  <g class="float" style="animation-delay:2.6s"><text x="${X - 92}" y="150" class="sym" fill="${t.glow}">;</text></g>
+
+  <!-- body -->
+  <g class="breathe">
+    <path d="M${X - 92},236 C${X - 90},178 ${X - 62},160 ${X},158 C${X + 62},160 ${X + 90},178 ${X + 92},236 Z" fill="${C.shirt}"/>
+    <path d="M${X - 14},158 Q${X},172 ${X + 14},158 Z" fill="${C.shirtShade}"/>
+    <rect x="${X - 10}" y="136" width="20" height="26" rx="8" fill="${C.skinShade}"/>
+
+    <!-- back hair -->
+    <path d="M${X - 44},92 C${X - 52},130 ${X - 50},170 ${X - 36},196 L${X + 36},196 C${X + 50},170 ${X + 52},130 ${X + 44},92 Z" fill="${C.hair}"/>
+
+    <g class="nod">
+      <!-- bun -->
+      <circle cx="${X + 4}" cy="50" r="17" fill="${C.hair}"/>
+      <path d="M${X - 6},44 q8,-8 18,0" stroke="${C.hairHi}" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <!-- ears and face -->
+      <ellipse cx="${X - 35}" cy="104" rx="6" ry="8" fill="${C.skinShade}"/>
+      <ellipse cx="${X + 35}" cy="104" rx="6" ry="8" fill="${C.skinShade}"/>
+      <ellipse cx="${X}" cy="100" rx="35" ry="40" fill="${C.skin}"/>
+      <!-- hair cap and side-swept fringe -->
+      <path d="M${X - 36},98 C${X - 42},50 ${X + 42},50 ${X + 36},98 C${X + 32},80 ${X + 16},70 ${X + 4},80 C${X - 8},70 ${X - 26},76 ${X - 36},98 Z" fill="${C.hair}"/>
+      <!-- eyes looking down at the screen -->
+      <g class="blink">
+        <ellipse cx="${X - 13}" cy="108" rx="3.4" ry="4" fill="${C.glasses}"/>
+        <ellipse cx="${X + 13}" cy="108" rx="3.4" ry="4" fill="${C.glasses}"/>
+      </g>
+      <!-- glasses -->
+      <g fill="none" stroke="${C.glasses}" stroke-width="2">
+        <circle cx="${X - 13}" cy="106" r="10"/>
+        <circle cx="${X + 13}" cy="106" r="10"/>
+        <path d="M${X - 3},105 q3,-3 6,0"/>
+      </g>
+      <path d="M${X - 18},100 l4,-4" stroke="#fff" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"/>
+      <ellipse cx="${X - 24}" cy="121" rx="5" ry="3" fill="${C.blush}" opacity=".55"/>
+      <ellipse cx="${X + 24}" cy="121" rx="5" ry="3" fill="${C.blush}" opacity=".55"/>
+      <path d="M${X - 5},126 q5,4 10,0" stroke="${C.skinShade}" stroke-width="2" fill="none" stroke-linecap="round"/>
+    </g>
+
+    <!-- arms reaching to the keyboard -->
+    <g class="typeL"><path d="M${X - 78},200 C${X - 74},222 ${X - 60},232 ${X - 40},234" stroke="${C.shirt}" stroke-width="20" fill="none" stroke-linecap="round"/><circle cx="${X - 38}" cy="233" r="8" fill="${C.skin}"/></g>
+    <g class="typeR"><path d="M${X + 78},200 C${X + 74},222 ${X + 60},232 ${X + 40},234" stroke="${C.shirt}" stroke-width="20" fill="none" stroke-linecap="round"/><circle cx="${X + 38}" cy="233" r="8" fill="${C.skin}"/></g>
+  </g>
+
+  <!-- desk -->
+  <rect x="${X - 190}" y="236" width="${W - X + 190}" height="60" rx="6" fill="${t.desk}"/>
+  <rect x="${X - 190}" y="236" width="${W - X + 190}" height="4" rx="2" fill="${t.deskEdge}"/>
+
+  <!-- laptop (lid facing us) -->
+  <rect x="${X - 74}" y="160" width="148" height="78" rx="8" fill="${C.laptop}"/>
+  <rect x="${X - 86}" y="234" width="172" height="7" rx="3.5" fill="${C.laptopEdge}"/>
+  <text x="${X}" y="205" text-anchor="middle" class="logo" fill="#0f2a20">&lt;/&gt;</text>
+
+  <!-- mug -->
+  <g transform="translate(${X + 98} 206)">
+    <rect width="26" height="30" rx="5" fill="${C.mug}"/>
+    <path d="M26,8 q11,0 11,10 q0,10 -11,10" stroke="${C.mug}" stroke-width="4" fill="none"/>
+    <path class="steam" d="M8,-6 q-5,-7 0,-14 q5,-7 0,-14" stroke="${t.soft}" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path class="steam" style="animation-delay:.9s" d="M17,-6 q-5,-7 0,-14 q5,-7 0,-14" stroke="${t.soft}" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>`;
+}
+
+function render(t) {
   const L = 48;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="t d">
   <title id="t">Jahaziel Sison</title>
-  <desc id="d">Full-stack web and mobile developer in the Philippines. I build apps that read the map: trip plans, safer rentals, flood zones. Open to junior full-stack, web and mobile roles.</desc>
-  <defs>
-    <clipPath id="card"><rect width="${W}" height="${H}" rx="14"/></clipPath>
-    <linearGradient id="fade" x1="0" x2="1" y1="0" y2="0">
-      <stop offset="0" stop-color="#fff" stop-opacity="0.12"/>
-      <stop offset="0.72" stop-color="#fff" stop-opacity="1"/>
-    </linearGradient>
-    <mask id="m"><rect width="${W}" height="${H}" fill="url(#fade)"/></mask>
-  </defs>
+  <desc id="d">Full-stack web and mobile developer in the Philippines. I build apps that read the map: trip plans, safer rentals, flood zones. Open to junior full-stack, web and mobile roles. An illustration shows a girl with glasses coding on a laptop.</desc>
+  <defs><clipPath id="card"><rect width="${W}" height="${H}" rx="14"/></clipPath></defs>
   <style>
-    .c { fill: none; stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.6s cubic-bezier(.3,.6,.2,1) forwards; }
-    .pin { opacity: 0; transform: translateY(-14px); animation: drop .5s cubic-bezier(.3,1.6,.5,1) 1.5s forwards; }
-    .lbl { opacity: 0; animation: show .4s ease 1.9s forwards; }
-    @keyframes draw { to { stroke-dashoffset: 0; } }
-    @keyframes drop { to { opacity: 1; transform: none; } }
-    @keyframes show { to { opacity: 1; } }
+    .sym { font: 700 20px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .logo { font: 800 16px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; opacity: .35; }
+    .nod { transform-box: view-box; transform-origin: ${X}px 140px; animation: nod 4s ease-in-out infinite; }
+    .breathe { animation: breathe 4s ease-in-out infinite; }
+    .blink { transform-box: fill-box; transform-origin: center; animation: blink 4.5s infinite; }
+    .typeL { animation: type .32s ease-in-out infinite alternate; }
+    .typeR { animation: type .32s ease-in-out .16s infinite alternate; }
+    .float { opacity: 0; animation: float 4s ease-out infinite; }
+    .steam { opacity: 0; animation: steam 2.4s ease-out infinite; }
+    @keyframes nod { 0%,100% { transform: rotate(-2deg); } 50% { transform: rotate(2deg); } }
+    @keyframes breathe { 0%,100% { transform: translateY(0); } 50% { transform: translateY(1.5px); } }
+    @keyframes blink { 0%,92%,100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+    @keyframes type { to { transform: translateY(-3px); } }
+    @keyframes float { 0% { opacity: 0; transform: translateY(10px); } 25% { opacity: 1; } 100% { opacity: 0; transform: translateY(-26px); } }
+    @keyframes steam { 0% { opacity: 0; transform: translateY(4px); } 40% { opacity: .8; } 100% { opacity: 0; transform: translateY(-8px); } }
     @media (prefers-reduced-motion: reduce) {
-      .c { animation: none; stroke-dashoffset: 0; }
-      .pin, .lbl { animation: none; opacity: 1; transform: none; }
+      .nod, .breathe, .blink, .typeL, .typeR { animation: none; }
+      .float, .steam { animation: none; opacity: .7; }
     }
   </style>
   <g clip-path="url(#card)">
     <rect width="${W}" height="${H}" fill="${t.bg}"/>
-    <g mask="url(#m)">
-    ${contours}
-    </g>
+    ${girl(t)}
   </g>
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="14" fill="none" stroke="${t.border}"/>
-
-  <g class="pin">
-    <g transform="translate(${PEAK.x} ${PEAK.y + 4})">
-      <path d="M0,0 C-8,-10 -11,-14 -11,-20 A11,11 0 0 1 11,-20 C11,-14 8,-10 0,0 Z" fill="${t.pin}"/>
-      <circle cy="-20" r="4" fill="${t.pinDot}"/>
-    </g>
-  </g>
 
   ${text("name", L, 112, t.text)}
   ${text("line1", L, 152, t.soft)}
   ${text("line2", L, 176, t.soft)}
-  <circle cx="${L + 5}" cy="${227}" r="5" fill="${t.pin}"/>
+  <circle cx="${L + 5}" cy="227" r="5" fill="${t.accent}"/>
   ${text("status", L + 18, 232, t.text)}
 </svg>`;
 }
