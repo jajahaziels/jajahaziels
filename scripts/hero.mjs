@@ -20,12 +20,76 @@ const lines = [
   [256, "stack", ["angular", "ionic", "node", "php", "python"], 3.3],
 ];
 
-// Radar
-const RX = 672, RY = 140, RR = 84;
-const blips = [
-  { name: "WanderNas", angle: -35, dist: 0.62, delay: 0 },
-  { name: "Tahanan", angle: 150, dist: 0.7, delay: 1.3 },
-];
+// Phone mockup: a map screen with a route and a Nas AI card, plus status chips.
+const PX = 548, PY = 22, PW = 142, PH = 258; // phone frame
+const RX = PX + PW / 2, RY = H / 2; // glow centre
+const MAP = {
+  dark: { screen: "#0f1a14", road: "#1e2d25", water: "#10283a", park: "#173826", frame: "#2b333d" },
+  light: { screen: "#eef6f0", road: "#ffffff", water: "#cfe6f3", park: "#d3ecdb", frame: "#c9d1d9" },
+};
+
+function phone(t, m) {
+  const sx = PX + 6, sy = PY + 6, sw = PW - 12, sh = PH - 12; // screen
+  const route = `M${sx + 22},${sy + 172} C${sx + 30},${sy + 140} ${sx + 58},${sy + 150} ${sx + 64},${sy + 120} S${sx + 92},${sy + 104} ${sx + 100},${sy + 84}`;
+  const chips = [
+    { text: "OPEN TO WORK", live: true },
+    { text: "FULL-STACK" },
+    { text: "WEB · MOBILE" },
+    { text: "PH · UTC+8" },
+  ];
+  const cx0 = PX + PW + 18, cw = W - 30 - cx0, chH = 26, gap = 10;
+  const cy0 = RY - (chips.length * chH + (chips.length - 1) * gap) / 2;
+  const chipSvg = chips
+    .map((c, k) => {
+      const y = cy0 + k * (chH + gap);
+      return `<g class="fade" style="animation-delay:${0.4 + k * 0.15}s">
+      <rect x="${cx0}" y="${y}" width="${cw}" height="${chH}" rx="${chH / 2}" fill="${t.panel}" stroke="${c.live ? t.accent : t.border}" stroke-opacity="${c.live ? 0.7 : 1}"/>
+      ${c.live ? `<circle cx="${cx0 + 14}" cy="${y + chH / 2}" r="3.5" fill="${t.accent}"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/></circle>` : `<circle cx="${cx0 + 14}" cy="${y + chH / 2}" r="2.5" fill="${t.muted}"/>`}
+      <text x="${cx0 + 25}" y="${y + chH / 2 + 4}" class="chip"${c.live ? ` fill="${t.accent}"` : ""}>${c.text}</text>
+    </g>`;
+    })
+    .join("");
+
+  return `
+  <clipPath id="screen"><rect x="${sx}" y="${sy}" width="${sw}" height="${sh}" rx="18"/></clipPath>
+  <rect x="${PX + 3}" y="${PY + 6}" width="${PW}" height="${PH}" rx="24" fill="#000" opacity="${t === THEMES.dark ? 0.35 : 0.06}"/>
+  <rect x="${PX}" y="${PY}" width="${PW}" height="${PH}" rx="24" fill="${m.frame}"/>
+  <g clip-path="url(#screen)">
+    <rect x="${sx}" y="${sy}" width="${sw}" height="${sh}" fill="${m.screen}"/>
+    <path d="M${sx - 5},${sy + 200} C${sx + 30},${sy + 190} ${sx + 40},${sy + 230} ${sx + 80},${sy + 225} S${sx + 130},${sy + 240} ${sx + 140},${sy + 236} V${sy + sh} H${sx - 5} Z" fill="${m.water}"/>
+    <ellipse cx="${sx + 98}" cy="${sy + 150}" rx="22" ry="16" fill="${m.park}"/>
+    <ellipse cx="${sx + 26}" cy="${sy + 95}" rx="16" ry="12" fill="${m.park}"/>
+    <g stroke="${m.road}" stroke-linecap="round" fill="none">
+      <path d="M${sx - 5},${sy + 128} L${sx + sw + 5},${sy + 104}" stroke-width="7"/>
+      <path d="M${sx + 48},${sy - 5} L${sx + 70},${sy + sh}" stroke-width="7"/>
+      <path d="M${sx - 5},${sy + 64} L${sx + sw + 5},${sy + 82}" stroke-width="4"/>
+      <path d="M${sx + 108},${sy - 5} L${sx + 92},${sy + sh}" stroke-width="4"/>
+      <path d="M${sx - 5},${sy + 172} L${sx + sw + 5},${sy + 182}" stroke-width="4"/>
+    </g>
+    <path d="${route}" fill="none" stroke="${t.accent}" stroke-opacity="0.25" stroke-width="5" stroke-linecap="round"/>
+    <path d="${route}" fill="none" stroke="${t.accent}" stroke-width="3" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100">
+      <animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;0.55;1" dur="4s" begin="0.8s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="${sx + 22}" cy="${sy + 172}" r="5" fill="${m.screen}" stroke="${t.accent}" stroke-width="2.5"/>
+    <g transform="translate(${sx + 100} ${sy + 84})">
+      <circle r="4" fill="none" stroke="${t.accent}" stroke-width="1.5"><animate attributeName="r" values="4;15" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="2s" repeatCount="indefinite"/></circle>
+      <path d="M0,0 C-7,-9 -9,-12 -9,-17 A9,9 0 0 1 9,-17 C9,-12 7,-9 0,0 Z" fill="${t.accent}"/>
+      <circle cy="-17" r="3.2" fill="${m.screen}"/>
+    </g>
+    <text x="${sx + 14}" y="${sy + 16}" class="ph">9:41</text>
+    <rect x="${sx + sw / 2 - 22}" y="${sy + 7}" width="44" height="12" rx="6" fill="#000"/>
+    <rect x="${sx + 8}" y="${sy + 26}" width="${sw - 16}" height="22" rx="11" fill="${t.panel}" stroke="${t.border}"/>
+    <circle cx="${sx + 20}" cy="${sy + 37}" r="3.5" fill="none" stroke="${t.muted}" stroke-width="1.3"/>
+    <text x="${sx + 29}" y="${sy + 40.5}" class="ph" fill="${t.muted}">Where to next?</text>
+    <rect x="${sx}" y="${sy + sh - 62}" width="${sw}" height="70" rx="14" fill="${t.panel}"/>
+    <rect x="${sx + sw / 2 - 14}" y="${sy + sh - 56}" width="28" height="3" rx="1.5" fill="${t.border}"/>
+    <text x="${sx + 12}" y="${sy + sh - 38}" class="nas">✦ Nas AI</text>
+    <text x="${sx + 12}" y="${sy + sh - 22}" class="ph">Planning your trip</text>
+    ${[0, 1, 2].map((k) => `<circle cx="${sx + 103 + k * 7}" cy="${sy + sh - 25}" r="2" fill="${t.accent}"><animate attributeName="opacity" values=".2;1;.2" dur="1.2s" begin="${k * 0.2}s" repeatCount="indefinite"/></circle>`).join("")}
+  </g>
+  <rect x="${sx}" y="${sy}" width="${sw}" height="${sh}" rx="18" fill="none" stroke="#000" stroke-opacity="0.25"/>
+  ${chipSvg}`;
+}
 
 function render(t) {
   const term = lines
@@ -54,34 +118,6 @@ function render(t) {
     })
     .join("\n");
 
-  const rings = [0.33, 0.66, 1]
-    .map((f) => `<circle cx="${RX}" cy="${RY}" r="${RR * f}" fill="none" stroke="${t.grid}"/>`)
-    .join("");
-  const ticks = Array.from({ length: 36 }, (_, k) => {
-    const a = (k * 10 * Math.PI) / 180, l = k % 9 === 0 ? 8 : 4;
-    return `<line x1="${RX + Math.cos(a) * RR}" y1="${RY + Math.sin(a) * RR}" x2="${RX + Math.cos(a) * (RR + l)}" y2="${RY + Math.sin(a) * (RR + l)}" stroke="${t.grid}"/>`;
-  }).join("");
-
-  const a0 = (-45 * Math.PI) / 180;
-  const sweep = `M${RX},${RY} L${RX + RR},${RY} A${RR},${RR} 0 0 0 ${(RX + Math.cos(a0) * RR).toFixed(1)},${(RY + Math.sin(a0) * RR).toFixed(1)} Z`;
-
-  const blipSvg = blips
-    .map((b) => {
-      const a = (b.angle * Math.PI) / 180;
-      const x = RX + Math.cos(a) * RR * b.dist, y = RY + Math.sin(a) * RR * b.dist;
-      const right = Math.cos(a) >= 0;
-      return `<g>
-        <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4" fill="${t.accent}"/>
-        <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4" fill="none" stroke="${t.accent}" stroke-width="1.5">
-          <animate attributeName="r" values="4;16" dur="2.6s" begin="${b.delay}s" repeatCount="indefinite"/>
-          <animate attributeName="opacity" values="0.9;0" dur="2.6s" begin="${b.delay}s" repeatCount="indefinite"/>
-        </circle>
-        <line x1="${x.toFixed(1)}" y1="${y.toFixed(1)}" x2="${(x + (right ? 22 : -22)).toFixed(1)}" y2="${(y - 14).toFixed(1)}" stroke="${t.muted}" stroke-opacity="0.6"/>
-        <text x="${(x + (right ? 26 : -26)).toFixed(1)}" y="${(y - 12).toFixed(1)}" text-anchor="${right ? "start" : "end"}" class="blip">${b.name}</text>
-      </g>`;
-    })
-    .join("");
-
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="t d">
   <title id="t">Jahaziel Sison, Full-stack Web and Mobile Developer</title>
   <desc id="d">Terminal-style header. Jahaziel Sison, Full-stack Web and Mobile Developer from the Philippines, working with Angular, Ionic, Node.js, PHP and Python. Open to junior full-stack, web and mobile roles.</desc>
@@ -103,6 +139,11 @@ function render(t) {
     .out { font: 500 16px ${SANS}; fill: ${t.text}; }
     .tag { font: 600 12px ${MONO}; fill: ${t.accent}; }
     .title { font: 500 12px ${MONO}; fill: ${t.muted}; }
+    .chip { font: 700 9.5px ${MONO}; fill: ${t.text}; letter-spacing: 0.02em; }
+    .ph { font: 600 9px ${SANS}; fill: ${t.text}; }
+    .nas { font: 700 10px ${SANS}; fill: ${t.accent}; }
+    .fade { opacity: 0; animation: in .5s ease forwards; }
+    @keyframes in { to { opacity: 1; } }
     .blip { font: 600 12px ${MONO}; fill: ${t.text}; }
     .meta { font: 500 11px ${MONO}; fill: ${t.muted}; letter-spacing: 0.06em; }
     .pill { font: 700 11px ${SANS}; fill: ${t.text}; letter-spacing: 0.08em; }
@@ -128,21 +169,8 @@ function render(t) {
     <set attributeName="opacity" to="1" begin="3.8s" fill="freeze"/>
   </rect>
 
-  <!-- radar -->
-  <text x="${W - 30}" y="30" text-anchor="end" class="meta">PH · UTC+8 · 12.88°N 121.77°E</text>
-  ${rings}${ticks}
-  <line x1="${RX - RR}" x2="${RX + RR}" y1="${RY}" y2="${RY}" stroke="${t.grid}"/>
-  <line x1="${RX}" x2="${RX}" y1="${RY - RR}" y2="${RY + RR}" stroke="${t.grid}"/>
-  <path d="${sweep}" fill="url(#sweep)">
-    <animateTransform attributeName="transform" type="rotate" from="0 ${RX} ${RY}" to="360 ${RX} ${RY}" dur="5s" repeatCount="indefinite"/>
-  </path>
-  ${blipSvg}
-  <circle cx="${RX}" cy="${RY}" r="5" fill="${t.bg}" stroke="${t.accent}" stroke-width="2.5"/>
-
-  <!-- status pill -->
-  <rect x="${RX - 150}" y="246" width="300" height="28" rx="14" fill="${t.panel}" stroke="${t.accent}" stroke-opacity="0.5"/>
-  <circle cx="${RX - 130}" cy="260" r="4" fill="${t.accent}"><animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/></circle>
-  <text x="${RX - 118}" y="264" class="pill">OPEN TO WORK · JUNIOR FULL-STACK</text>
+  <!-- phone -->
+  ${phone(t, MAP[t === THEMES.dark ? "dark" : "light"])}
 </svg>`;
 }
 
