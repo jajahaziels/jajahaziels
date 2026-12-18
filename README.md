@@ -1,4 +1,4 @@
-<p align="center">
+<p align="left">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jajahaziels/jajahaziels/85bac26c0b0d371add1da680d4b610a2180a071b/assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jajahaziels/jajahaziels/85bac26c0b0d371add1da680d4b610a2180a071b/assets/hero-light.svg" />
@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-<p align="center">
+<p align="left">
   <img src="https://komarev.com/ghpvc/?username=jajahaziels&label=profile%20views&color=3fb27f&style=flat-square" alt="Profile views" />
 </p>
 
