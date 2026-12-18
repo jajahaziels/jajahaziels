@@ -1,51 +1,42 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6f43,100:3fb27f&height=170&section=header&text=Jahaziel%20Sison&fontSize=42&fontColor=ffffff&desc=Full-stack%20Web%20%26%20Mobile%20Developer&descSize=18&descAlignY=72" alt="Jahaziel Sison banner" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1f6f43,100:3fb27f&height=140&text=Jahaziel%20Sison&fontSize=40&fontColor=ffffff&fontAlignY=42&desc=Full-stack%20Web%20%26%20Mobile%20Developer%20%C2%B7%20Philippines&descSize=16&descAlignY=72" alt="Jahaziel Sison, Full-stack Web & Mobile Developer" />
 </p>
 
-# Hi, I'm Jahaziel Sison 👋
+<p align="center">
+  I build web and mobile apps with <b>maps</b>, <b>location data</b> and <b>AI</b>, apps that solve real local problems.
+</p>
 
-**Full-stack web & mobile developer** from the Philippines 🇵🇭, building with **PHP / MySQL** and the **MEAN stack** (MongoDB · Express · Angular · Node.js).
-I build location-aware apps: interactive maps, geographic data and AI features that solve real local problems.
+<br>
 
-- 🔭 Currently building **Lakby**, a mobile tourism app for the Philippines with an AI trip planner
-- 🏠 Built **Tahanan**, a hazard-aware apartment rental platform with flood and fault-line maps
-- 🎯 Open to: Junior Full-stack / Web / Mobile developer roles
+## 🚀 Projects
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📱 Lakby</h3>
+      <p>A travel app for the Philippines. Find places on a map and let <b>AI plan your trip</b>.</p>
+      <p><sub>Angular · Ionic · Node.js · MongoDB · Google Maps · Claude AI</sub></p>
+      <p><sub><i>Team project · in progress</i></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏠 Tahanan</h3>
+      <p>An apartment rental site that shows <b>flood zones and fault lines</b> on a map, so renters know the area is safe.</p>
+      <p><sub>PHP · MySQL · JavaScript · Bootstrap · Leaflet</sub></p>
+      <p><sub><i>Capstone project</i></sub></p>
+    </td>
+  </tr>
+</table>
 
-### 🚀 Featured Projects
+<br>
 
-#### 📱 Lakby: Mobile Tourism App for the Philippines
-Discover destinations, find nearby places on a map, claim vouchers and plan trips with an **AI itinerary planner**. Packaged as an Android app.
-- **My role:** built the AI Trip Planner chat (Claude API) that creates itineraries from real database places, the itinerary editor and "Add to Itinerary", and handled the final merge and demo build
-- **Stack:** MongoDB · Express · Angular (Ionic) · Node.js · Capacitor · Google Maps API · JWT auth
-- *Team project · in progress*
-
-#### 🏠 Tahanan: Hazard-Aware Apartment Rental Platform
-A rental platform that connects tenants and landlords and shows **the risks of each area**, not just the listing.
-- 🗺️ Interactive **Leaflet** map with **GeoJSON** layers: 5-year and 100-year flood zones, the West Valley Fault and barangay boundaries
-- 👥 Three roles: tenant, landlord and admin, with identity and property verification
-- 📝 Rental requests, lease generation (PDF), rent payments, maintenance requests and real-time messaging
-- 🔐 Google login, OTP verification, audit trail, scheduled rent reminders and alert emails
-- **Stack:** PHP · MySQL · JavaScript · Bootstrap · Leaflet · FPDF · XAMPP
-- *Capstone project*
-
----
-
-### 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,angular,php,nodejs,express,mysql,mongodb,git,github,vscode,postman&perline=8" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,angular,php,nodejs,express,mysql,mongodb,git,vscode&perline=13" alt="HTML, CSS, JavaScript, TypeScript, Bootstrap, Angular, PHP, Node.js, Express, MySQL, MongoDB, Git, VS Code" />
 </p>
 
-- **Frontend:** HTML · CSS · JavaScript · Bootstrap · Angular · Ionic · TypeScript
-- **Backend:** PHP · Node.js · Express · REST APIs
-- **Databases:** MySQL · MongoDB
-- **Maps & GIS:** Leaflet · Google Maps API · GeoJSON
-- **Mobile:** Capacitor (Android)
-- **AI:** Claude API
-- **Tools:** Git · GitHub · XAMPP · phpMyAdmin · Postman · VS Code
+<br>
 
----
+## 🎯 Open to Work
 
-<p align="center"><i>“Building apps that help people decide where to live, and where to go next.”</i></p>
+Looking for **Junior Full-stack, Web or Mobile Developer** roles.
