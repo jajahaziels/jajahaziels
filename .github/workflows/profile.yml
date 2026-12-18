@@ -41,8 +41,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            assets/snake-light.svg?color_snake=#1f6f43&color_dots=#ebedf0,#c5e8d2,#7fcfa0,#3fb27f,#1f6f43
-            assets/snake-dark.svg?palette=github-dark&color_snake=#3fb27f&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353
+            assets/snake-light.svg?color_snake=#2e2a25&color_dots=#f1ebe1,#e5d3bc,#d1b08c,#a8835f,#6f5238
+            assets/snake-dark.svg?color_snake=#f5efe6&color_dots=#262320,#5a4634,#8a6a4c,#a8835f,#d9bc9a
 
       - name: Commit and pin README to the new assets
         run: |

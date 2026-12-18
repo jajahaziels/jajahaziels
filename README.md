@@ -7,7 +7,7 @@
 </p>
 
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=jajahaziels&label=profile%20views&color=3fb27f&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=jajahaziels&label=profile%20views&color=a8835f&style=flat-square" alt="Profile views" />
 </p>
 
 <br>
@@ -34,12 +34,12 @@ const jahaziel = {
       <p>A discovery travel app for the Philippines. Explore destinations with rich details and guides from fellow travelers, then let <b>Nas AI</b> plan your trip and design your own <b>itinerary brochure</b>.</p>
       <p>👤 <b>My role:</b> Team Leader · Project Manager · Full-stack Developer · Designer</p>
       <p>
-        <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular" />
-        <img src="https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white" alt="Ionic" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-        <img src="https://img.shields.io/badge/Google%20Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white" alt="Google Maps" />
-        <img src="https://img.shields.io/badge/Claude%20AI-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude AI" />
+        <img src="https://img.shields.io/badge/Angular-F1EBE1?style=flat-square&logo=angular&logoColor=A8835F" alt="Angular" />
+        <img src="https://img.shields.io/badge/Ionic-F1EBE1?style=flat-square&logo=ionic&logoColor=A8835F" alt="Ionic" />
+        <img src="https://img.shields.io/badge/Node.js-F1EBE1?style=flat-square&logo=nodedotjs&logoColor=A8835F" alt="Node.js" />
+        <img src="https://img.shields.io/badge/MongoDB-F1EBE1?style=flat-square&logo=mongodb&logoColor=A8835F" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/Google%20Maps-F1EBE1?style=flat-square&logo=googlemaps&logoColor=A8835F" alt="Google Maps" />
+        <img src="https://img.shields.io/badge/Claude%20AI-F1EBE1?style=flat-square&logo=anthropic&logoColor=A8835F" alt="Claude AI" />
       </p>
       <sub>🟢 Team project · in progress</sub>
     </td>
@@ -48,11 +48,11 @@ const jahaziel = {
       <p>A map-aware rental platform with <b>admin-verified landlords and listings</b>, so every apartment shows correct, up-to-date details. It layers <b>flood zones, fault lines, barangay boundaries, hospitals and evacuation centers</b> on the map, and includes ID verification, OTP security, PDF contracts, lease tracking, maintenance requests and audit logs.</p>
       <p>👤 <b>My role:</b> Team Leader · Project Manager · Full-stack Developer</p>
       <p>
-        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-        <img src="https://img.shields.io/badge/Google%20Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white" alt="Google Maps" />
+        <img src="https://img.shields.io/badge/PHP-F1EBE1?style=flat-square&logo=php&logoColor=A8835F" alt="PHP" />
+        <img src="https://img.shields.io/badge/MySQL-F1EBE1?style=flat-square&logo=mysql&logoColor=A8835F" alt="MySQL" />
+        <img src="https://img.shields.io/badge/JavaScript-F1EBE1?style=flat-square&logo=javascript&logoColor=A8835F" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Bootstrap-F1EBE1?style=flat-square&logo=bootstrap&logoColor=A8835F" alt="Bootstrap" />
+        <img src="https://img.shields.io/badge/Google%20Maps-F1EBE1?style=flat-square&logo=googlemaps&logoColor=A8835F" alt="Google Maps" />
       </p>
       <sub>🎓 Capstone project</sub>
     </td>
@@ -62,7 +62,7 @@ const jahaziel = {
 ## 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,bootstrap,angular,php,nodejs,express,mysql,mongodb,git,github,vscode,figma&perline=8&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, Python, Bootstrap, Angular, PHP, Node.js, Express, MySQL, MongoDB, Git, GitHub, VS Code, Figma" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,bootstrap,angular,php,nodejs,express,mysql,mongodb,git,github,vscode,figma&perline=8&theme=light" alt="HTML, CSS, JavaScript, TypeScript, Python, Bootstrap, Angular, PHP, Node.js, Express, MySQL, MongoDB, Git, GitHub, VS Code, Figma" />
 </p>
 
 ## 📊 GitHub analytics
@@ -76,8 +76,8 @@ const jahaziel = {
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=jajahaziels&hide_border=true&background=0d1117&ring=3fb27f&fire=3fb27f&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=3fb27f&sideLabels=8b949e&dates=8b949e&stroke=30363d" width="49%" alt="All-time contribution streak" />
-  <img src="https://github-readme-stats.vercel.app/api?username=jajahaziels&show_icons=true&hide_border=true&bg_color=0d1117&title_color=3fb27f&icon_color=3fb27f&text_color=e6edf3&include_all_commits=true&rank_icon=github&hide=stars&custom_title=Public%20GitHub%20stats" width="49%" alt="Public GitHub stats" />
+  <img src="https://streak-stats.demolab.com/?user=jajahaziels&background=FAF7F2&border=E5DCCD&stroke=E5DCCD&ring=A8835F&fire=A8835F&currStreakNum=2E2A25&sideNums=2E2A25&currStreakLabel=A8835F&sideLabels=8A8176&dates=8A8176&border_radius=12" width="49%" alt="All-time contribution streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=jajahaziels&show_icons=true&bg_color=FAF7F2&border_color=E5DCCD&title_color=A8835F&icon_color=A8835F&text_color=2E2A25&ring_color=A8835F&border_radius=12&include_all_commits=true&rank_icon=github&hide=stars&custom_title=Public%20GitHub%20stats" width="49%" alt="Public GitHub stats" />
 </p>
 
 <p align="center"><sub>Analytics card is generated by a GitHub Action every 12 hours and includes private-repo activity.</sub></p>
