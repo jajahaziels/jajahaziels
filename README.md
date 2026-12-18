@@ -49,7 +49,7 @@ const jahaziel = {
     <td width="50%" valign="top">
       <h3>🏠 Tahanan</h3>
       <p>An apartment rental site that shows <b>flood zones and fault lines</b> on a map, so renters know the area is safe.</p>
-      <p>👤 <b>My role:</b> Team Leader · Project Manager · Full-stack Developer · Designer</p>
+      <p>👤 <b>My role:</b> Team Leader · Project Manager · Full-stack Developer</p>
       <p>
         <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
         <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
