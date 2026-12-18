@@ -48,6 +48,10 @@ for (const d of days) weekdayTotals[new Date(d.date + "T00:00:00Z").getUTCDay()]
 const WD = ["Sundays", "Mondays", "Tuesdays", "Wednesdays", "Thursdays", "Fridays", "Saturdays"];
 const busiestWeekday = WD[weekdayTotals.indexOf(Math.max(...weekdayTotals))];
 
+const monthMap = new Map();
+for (const d of days) monthMap.set(d.date.slice(0, 7), (monthMap.get(d.date.slice(0, 7)) || 0) + d.contributionCount);
+const monthly = [...monthMap.values()].slice(-12);
+
 const weekly = cal.weeks.map((w) => ({
   start: w.contributionDays[0].date,
   total: w.contributionDays.reduce((s, d) => s + d.contributionCount, 0),
@@ -73,21 +77,72 @@ function render(t) {
     { label: "Longest streak", value: `${longest} day${longest === 1 ? "" : "s"}`, sub: longestEnd ? `ended ${fmtDate(longestEnd)}` : "—" },
     { label: "Best day", value: best.contributionCount.toLocaleString("en-US"), sub: fmtDate(best.date) },
   ];
-  const tileW = 190, tileH = 86, gap = 13.33, tx0 = 30, ty = 64;
-  const tileSvg = tiles
-    .map((s, k) => {
-      const x = tx0 + k * (tileW + gap);
-      return `<g class="fade" style="animation-delay:${k * 120}ms">
-      <rect x="${x}" y="${ty}" width="${tileW}" height="${tileH}" rx="10" fill="${t.panel}" stroke="${t.border}"/>
-      <text x="${x + 18}" y="${ty + 26}" class="lbl">${esc(s.label)}</text>
-      <text x="${x + 18}" y="${ty + 56}" class="val">${esc(s.value)}</text>
-      <text x="${x + 18}" y="${ty + 74}" class="sub">${esc(s.sub)}</text>
+  // One panel split into four columns; each column carries a small visual.
+  const px0 = 30, ty = 62, pw = W - 60, ph = 96, colW = pw / 4;
+  const vx = (x) => x + colW - 22; // right edge of a column's visual
+  const vis = [
+    // 1. monthly bars, latest month highlighted
+    (x) => {
+      const mx = Math.max(1, ...monthly);
+      return monthly
+        .map((v, k) => {
+          const h = Math.max(2, (v / mx) * 34);
+          const bx = vx(x) - (monthly.length - k) * 6 + 1;
+          return `<rect x="${bx}" y="${ty + 62 - h}" width="4" height="${h}" rx="1.5" fill="${t.accent}" opacity="${k === monthly.length - 1 ? 1 : 0.4}"/>`;
+        })
+        .join("");
+    },
+    // 2. last 14 days as a 2x7 dot grid
+    (x) =>
+      days
+        .slice(-14)
+        .map((d, k) => {
+          const c = k % 7, r = Math.floor(k / 7);
+          const on = d.contributionCount > 0;
+          return `<rect x="${vx(x) - 7 * 9 + c * 9 + 1}" y="${ty + 42 + r * 10}" width="7" height="7" rx="2" fill="${on ? t.accent : t.grid}"${on ? "" : ` stroke="${t.border}"`}/>`;
+        })
+        .join(""),
+    // 3. ring: current streak as a share of the longest
+    (x) => {
+      const r = 17, cxr = vx(x) - r - 2, cyr = ty + 47, C = 2 * Math.PI * r;
+      const p = longest ? Math.min(1, current / longest) : 0;
+      return `<circle cx="${cxr}" cy="${cyr}" r="${r}" fill="none" stroke="${t.grid}" stroke-width="5"/>
+      <circle cx="${cxr}" cy="${cyr}" r="${r}" fill="none" stroke="${t.accent}" stroke-width="5" stroke-linecap="round" stroke-dasharray="${(p * C).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 ${cxr} ${cyr})"/>
+      <text x="${cxr}" y="${cyr + 4}" text-anchor="middle" class="ring">${Math.round(p * 100)}%</text>`;
+    },
+    // 4. weekday distribution, busiest highlighted
+    (x) => {
+      const order = [1, 2, 3, 4, 5, 6, 0];
+      const mx = Math.max(1, ...weekdayTotals);
+      return order
+        .map((d, k) => {
+          const h = Math.max(2, (weekdayTotals[d] / mx) * 30);
+          const bx = vx(x) - (7 - k) * 8 + 1;
+          const top = weekdayTotals[d] === mx;
+          return `<rect x="${bx}" y="${ty + 58 - h}" width="6" height="${h}" rx="2" fill="${t.accent}" opacity="${top ? 1 : 0.4}"/>`;
+        })
+        .join("");
+    },
+  ];
+  tiles[2].sub = `${tiles[2].sub} · now at ${current}`;
+  tiles[3].sub = `${tiles[3].sub} · avg ${(cal.totalContributions / Math.max(1, activeDays)).toFixed(1)}/active day`;
+  const tileSvg =
+    `<rect x="${px0}" y="${ty}" width="${pw}" height="${ph}" rx="12" fill="${t.panel}" stroke="${t.border}"/>` +
+    [1, 2, 3].map((k) => `<line x1="${px0 + k * colW}" x2="${px0 + k * colW}" y1="${ty + 18}" y2="${ty + ph - 18}" stroke="${t.border}"/>`).join("") +
+    tiles
+      .map((s, k) => {
+        const x = px0 + k * colW;
+        return `<g class="fade" style="animation-delay:${k * 120}ms">
+      <text x="${x + 22}" y="${ty + 28}" class="lbl">${esc(s.label.toUpperCase())}</text>
+      <text x="${x + 22}" y="${ty + 60}" class="val">${esc(s.value)}</text>
+      <text x="${x + 22}" y="${ty + 80}" class="sub">${esc(s.sub)}</text>
+      ${vis[k](x)}
     </g>`;
-    })
-    .join("");
+      })
+      .join("");
 
   // weekly area chart
-  const cx = 62, cy = 186, cw = W - cx - 30, ch = 170;
+  const cx = 62, cy = 200, cw = W - cx - 30, ch = 158;
   const max = Math.max(1, ...weekly.map((w) => w.total));
   const step = niceStep(max);
   const top = Math.ceil(max / step) * step;
@@ -128,7 +183,8 @@ function render(t) {
     text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
     .h { font-size: 17px; font-weight: 600; fill: ${t.text}; }
     .hs { font-size: 12px; fill: ${t.muted}; }
-    .lbl { font-size: 12px; fill: ${t.muted}; }
+    .lbl { font-size: 10.5px; font-weight: 600; letter-spacing: .08em; fill: ${t.muted}; }
+    .ring { font-size: 10px; font-weight: 600; fill: ${t.text}; }
     .val { font-size: 24px; font-weight: 700; fill: ${t.text}; }
     .sub { font-size: 11px; fill: ${t.muted}; }
     .axis { font-size: 11px; fill: ${t.muted}; }
