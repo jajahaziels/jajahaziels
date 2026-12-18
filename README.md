@@ -1,17 +1,13 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6f43,100:3fb27f&height=190&section=header&text=Jahaziel%20Sison&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20Web%20and%20Mobile%20Developer%20%C2%B7%20Philippines&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Jahaziel Sison, Full-stack Web & Mobile Developer" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
+    <img src="assets/hero-dark.svg" width="100%" alt="Jahaziel Sison, Full-stack Web and Mobile Developer from the Philippines. Angular, Ionic, Node.js, PHP, Python. Open to junior full-stack roles." />
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/jajahaziels">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=3FB27F&center=true&vCenter=true&width=560&lines=I+build+apps+with+maps%2C+location+data+%26+AI;Angular+%C2%B7+Ionic+%C2%B7+Node.js+%C2%B7+PHP;Solving+real+local+problems+in+the+Philippines;Open+to+junior+developer+roles" alt="I build apps with maps, location data & AI" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Open%20to%20work-Junior%20Full--stack%20%C2%B7%20Web%20%C2%B7%20Mobile-1f6f43?style=for-the-badge&labelColor=0d1117" alt="Open to work" />
-  <img src="https://komarev.com/ghpvc/?username=jajahaziels&label=Profile%20views&color=3fb27f&style=for-the-badge" alt="Profile views" />
-  <a href="https://github.com/jajahaziels?tab=followers"><img src="https://img.shields.io/github/followers/jajahaziels?label=Followers&style=for-the-badge&color=3fb27f&labelColor=0d1117&logo=github" alt="Followers" /></a>
+  <img src="https://komarev.com/ghpvc/?username=jajahaziels&label=profile%20views&color=3fb27f&style=flat-square" alt="Profile views" />
 </p>
 
 <br>
