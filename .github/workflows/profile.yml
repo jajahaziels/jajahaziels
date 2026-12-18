@@ -20,6 +20,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 50
 
       - uses: actions/setup-node@v5
         with:
@@ -42,13 +44,13 @@ jobs:
             assets/snake-light.svg?color_snake=#1f6f43&color_dots=#ebedf0,#c5e8d2,#7fcfa0,#3fb27f,#1f6f43
             assets/snake-dark.svg?palette=github-dark&color_snake=#3fb27f&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353
 
-      - name: Version asset links
-        run: node scripts/bust.mjs
-
-      - name: Commit
+      - name: Commit and pin README to the new assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add assets README.md
-          git diff --cached --quiet || git commit -m "Refresh profile analytics [skip ci]"
+          git add assets
+          git diff --cached --quiet || git commit -m "Refresh profile assets [skip ci]"
+          node scripts/bust.mjs
+          git add README.md
+          git diff --cached --quiet || git commit -m "Point README at latest assets [skip ci]"
           git push
