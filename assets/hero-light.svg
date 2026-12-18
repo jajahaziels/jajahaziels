@@ -3,7 +3,7 @@
   <desc id="d">Terminal-style header. Jahaziel Sison, Full-stack Web and Mobile Developer from the Philippines, working with Angular, Ionic, Node.js, PHP and Python. Open to junior full-stack, web and mobile roles.</desc>
   <defs>
     <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="#e6eaef"/></pattern>
-    <radialGradient id="glow" cx="0.7905882352941176" cy="0.4666666666666667" r="0.45">
+    <radialGradient id="glow" cx="0.7282352941176471" cy="0.5" r="0.45">
       <stop offset="0%" stop-color="#8fd6ab" stop-opacity="0.35"/>
       <stop offset="100%" stop-color="#8fd6ab" stop-opacity="0"/>
     </radialGradient>
@@ -19,6 +19,11 @@
     .out { font: 500 16px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2328; }
     .tag { font: 600 12px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; fill: #1f883d; }
     .title { font: 500 12px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; fill: #656d76; }
+    .chip { font: 700 9.5px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; fill: #1f2328; letter-spacing: 0.02em; }
+    .ph { font: 600 9px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2328; }
+    .nas { font: 700 10px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f883d; }
+    .fade { opacity: 0; animation: in .5s ease forwards; }
+    @keyframes in { to { opacity: 1; } }
     .blip { font: 600 12px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; fill: #1f2328; }
     .meta { font: 500 11px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; fill: #656d76; letter-spacing: 0.06em; }
     .pill { font: 700 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2328; letter-spacing: 0.08em; }
@@ -60,35 +65,60 @@
     <set attributeName="opacity" to="1" begin="3.8s" fill="freeze"/>
   </rect>
 
-  <!-- radar -->
-  <text x="820" y="30" text-anchor="end" class="meta">PH · UTC+8 · 12.88°N 121.77°E</text>
-  <circle cx="672" cy="140" r="27.720000000000002" fill="none" stroke="#d8dee4"/><circle cx="672" cy="140" r="55.440000000000005" fill="none" stroke="#d8dee4"/><circle cx="672" cy="140" r="84" fill="none" stroke="#d8dee4"/><line x1="756" y1="140" x2="764" y2="140" stroke="#d8dee4"/><line x1="754.7238512530255" y1="154.58644692402214" x2="758.6630822650743" y2="155.28103963468988" stroke="#d8dee4"/><line x1="750.9341801460163" y1="168.72969203935617" x2="754.6929506291599" y2="170.09777261265884" stroke="#d8dee4"/><line x1="744.7461339178928" y1="182" x2="748.2102355330306" y2="184" stroke="#d8dee4"/><line x1="736.3477332219942" y1="193.9941592136693" x2="739.4119109944701" y2="196.56530965241546" stroke="#d8dee4"/><line x1="725.9941592136693" y1="204.34773322199413" x2="728.5653096524154" y2="207.41191099447008" stroke="#d8dee4"/><line x1="714" y1="212.74613391789285" x2="716" y2="216.21023553303058" stroke="#d8dee4"/><line x1="700.7296920393562" y1="218.9341801460163" x2="702.0977726126589" y2="222.69295062915995" stroke="#d8dee4"/><line x1="686.5864469240222" y1="222.7238512530255" x2="687.2810396346899" y2="226.6630822650743" stroke="#d8dee4"/><line x1="672" y1="224" x2="672" y2="232" stroke="#d8dee4"/><line x1="657.4135530759778" y1="222.7238512530255" x2="656.7189603653102" y2="226.6630822650743" stroke="#d8dee4"/><line x1="643.2703079606438" y1="218.9341801460163" x2="641.9022273873411" y2="222.69295062915995" stroke="#d8dee4"/><line x1="630" y1="212.74613391789285" x2="628" y2="216.2102355330306" stroke="#d8dee4"/><line x1="618.0058407863307" y1="204.34773322199413" x2="615.4346903475846" y2="207.41191099447008" stroke="#d8dee4"/><line x1="607.6522667780058" y1="193.99415921366932" x2="604.5880890055299" y2="196.56530965241546" stroke="#d8dee4"/><line x1="599.2538660821072" y1="182" x2="595.7897644669694" y2="184" stroke="#d8dee4"/><line x1="593.0658198539837" y1="168.7296920393562" x2="589.3070493708401" y2="170.09777261265887" stroke="#d8dee4"/><line x1="589.2761487469745" y1="154.58644692402214" x2="585.3369177349257" y2="155.28103963468988" stroke="#d8dee4"/><line x1="588" y1="140" x2="580" y2="140" stroke="#d8dee4"/><line x1="589.2761487469745" y1="125.41355307597784" x2="585.3369177349257" y2="124.71896036531012" stroke="#d8dee4"/><line x1="593.0658198539837" y1="111.27030796064383" x2="589.3070493708401" y2="109.90222738734116" stroke="#d8dee4"/><line x1="599.2538660821072" y1="98" x2="595.7897644669694" y2="96" stroke="#d8dee4"/><line x1="607.6522667780058" y1="86.00584078633071" x2="604.5880890055299" y2="83.43469034758455" stroke="#d8dee4"/><line x1="618.0058407863307" y1="75.65226677800585" x2="615.4346903475845" y2="72.58808900552995" stroke="#d8dee4"/><line x1="630" y1="67.25386608210717" x2="628" y2="63.789764466969416" stroke="#d8dee4"/><line x1="643.2703079606438" y1="61.06581985398371" x2="641.9022273873411" y2="57.307049370840076" stroke="#d8dee4"/><line x1="657.4135530759778" y1="57.27614874697453" x2="656.7189603653102" y2="53.33691773492569" stroke="#d8dee4"/><line x1="672" y1="56" x2="672" y2="48" stroke="#d8dee4"/><line x1="686.5864469240221" y1="57.27614874697451" x2="687.2810396346898" y2="53.33691773492569" stroke="#d8dee4"/><line x1="700.7296920393561" y1="61.06581985398368" x2="702.0977726126588" y2="57.30704937084005" stroke="#d8dee4"/><line x1="714" y1="67.25386608210715" x2="716" y2="63.7897644669694" stroke="#d8dee4"/><line x1="725.9941592136693" y1="75.65226677800584" x2="728.5653096524154" y2="72.58808900552992" stroke="#d8dee4"/><line x1="736.3477332219941" y1="86.00584078633068" x2="739.4119109944701" y2="83.4346903475845" stroke="#d8dee4"/><line x1="744.7461339178928" y1="97.99999999999997" x2="748.2102355330305" y2="95.99999999999996" stroke="#d8dee4"/><line x1="750.9341801460163" y1="111.27030796064383" x2="754.6929506291599" y2="109.90222738734116" stroke="#d8dee4"/><line x1="754.7238512530255" y1="125.41355307597777" x2="758.6630822650743" y2="124.71896036531005" stroke="#d8dee4"/>
-  <line x1="588" x2="756" y1="140" y2="140" stroke="#d8dee4"/>
-  <line x1="672" x2="672" y1="56" y2="224" stroke="#d8dee4"/>
-  <path d="M672,140 L756,140 A84,84 0 0 0 731.4,80.6 Z" fill="url(#sweep)">
-    <animateTransform attributeName="transform" type="rotate" from="0 672 140" to="360 672 140" dur="5s" repeatCount="indefinite"/>
-  </path>
-  <g>
-        <circle cx="714.7" cy="110.1" r="4" fill="#1f883d"/>
-        <circle cx="714.7" cy="110.1" r="4" fill="none" stroke="#1f883d" stroke-width="1.5">
-          <animate attributeName="r" values="4;16" dur="2.6s" begin="0s" repeatCount="indefinite"/>
-          <animate attributeName="opacity" values="0.9;0" dur="2.6s" begin="0s" repeatCount="indefinite"/>
-        </circle>
-        <line x1="714.7" y1="110.1" x2="736.7" y2="96.1" stroke="#656d76" stroke-opacity="0.6"/>
-        <text x="740.7" y="98.1" text-anchor="start" class="blip">WanderNas</text>
-      </g><g>
-        <circle cx="621.1" cy="169.4" r="4" fill="#1f883d"/>
-        <circle cx="621.1" cy="169.4" r="4" fill="none" stroke="#1f883d" stroke-width="1.5">
-          <animate attributeName="r" values="4;16" dur="2.6s" begin="1.3s" repeatCount="indefinite"/>
-          <animate attributeName="opacity" values="0.9;0" dur="2.6s" begin="1.3s" repeatCount="indefinite"/>
-        </circle>
-        <line x1="621.1" y1="169.4" x2="599.1" y2="155.4" stroke="#656d76" stroke-opacity="0.6"/>
-        <text x="595.1" y="157.4" text-anchor="end" class="blip">Tahanan</text>
-      </g>
-  <circle cx="672" cy="140" r="5" fill="#ffffff" stroke="#1f883d" stroke-width="2.5"/>
-
-  <!-- status pill -->
-  <rect x="522" y="246" width="300" height="28" rx="14" fill="#f6f8fa" stroke="#1f883d" stroke-opacity="0.5"/>
-  <circle cx="542" cy="260" r="4" fill="#1f883d"><animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/></circle>
-  <text x="554" y="264" class="pill">OPEN TO WORK · JUNIOR FULL-STACK</text>
+  <!-- phone -->
+  
+  <clipPath id="screen"><rect x="554" y="28" width="130" height="246" rx="18"/></clipPath>
+  <rect x="551" y="28" width="142" height="258" rx="24" fill="#000" opacity="0.06"/>
+  <rect x="548" y="22" width="142" height="258" rx="24" fill="#c9d1d9"/>
+  <g clip-path="url(#screen)">
+    <rect x="554" y="28" width="130" height="246" fill="#eef6f0"/>
+    <path d="M549,228 C584,218 594,258 634,253 S684,268 694,264 V274 H549 Z" fill="#cfe6f3"/>
+    <ellipse cx="652" cy="178" rx="22" ry="16" fill="#d3ecdb"/>
+    <ellipse cx="580" cy="123" rx="16" ry="12" fill="#d3ecdb"/>
+    <g stroke="#ffffff" stroke-linecap="round" fill="none">
+      <path d="M549,156 L689,132" stroke-width="7"/>
+      <path d="M602,23 L624,274" stroke-width="7"/>
+      <path d="M549,92 L689,110" stroke-width="4"/>
+      <path d="M662,23 L646,274" stroke-width="4"/>
+      <path d="M549,200 L689,210" stroke-width="4"/>
+    </g>
+    <path d="M576,200 C584,168 612,178 618,148 S646,132 654,112" fill="none" stroke="#1f883d" stroke-opacity="0.25" stroke-width="5" stroke-linecap="round"/>
+    <path d="M576,200 C584,168 612,178 618,148 S646,132 654,112" fill="none" stroke="#1f883d" stroke-width="3" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100">
+      <animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;0.55;1" dur="4s" begin="0.8s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="576" cy="200" r="5" fill="#eef6f0" stroke="#1f883d" stroke-width="2.5"/>
+    <g transform="translate(654 112)">
+      <circle r="4" fill="none" stroke="#1f883d" stroke-width="1.5"><animate attributeName="r" values="4;15" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="2s" repeatCount="indefinite"/></circle>
+      <path d="M0,0 C-7,-9 -9,-12 -9,-17 A9,9 0 0 1 9,-17 C9,-12 7,-9 0,0 Z" fill="#1f883d"/>
+      <circle cy="-17" r="3.2" fill="#eef6f0"/>
+    </g>
+    <text x="568" y="44" class="ph">9:41</text>
+    <rect x="597" y="35" width="44" height="12" rx="6" fill="#000"/>
+    <rect x="562" y="54" width="114" height="22" rx="11" fill="#f6f8fa" stroke="#d0d7de"/>
+    <circle cx="574" cy="65" r="3.5" fill="none" stroke="#656d76" stroke-width="1.3"/>
+    <text x="583" y="68.5" class="ph" fill="#656d76">Where to next?</text>
+    <rect x="554" y="212" width="130" height="70" rx="14" fill="#f6f8fa"/>
+    <rect x="605" y="218" width="28" height="3" rx="1.5" fill="#d0d7de"/>
+    <text x="566" y="236" class="nas">✦ Nas AI</text>
+    <text x="566" y="252" class="ph">Planning your trip</text>
+    <circle cx="657" cy="249" r="2" fill="#1f883d"><animate attributeName="opacity" values=".2;1;.2" dur="1.2s" begin="0s" repeatCount="indefinite"/></circle><circle cx="664" cy="249" r="2" fill="#1f883d"><animate attributeName="opacity" values=".2;1;.2" dur="1.2s" begin="0.2s" repeatCount="indefinite"/></circle><circle cx="671" cy="249" r="2" fill="#1f883d"><animate attributeName="opacity" values=".2;1;.2" dur="1.2s" begin="0.4s" repeatCount="indefinite"/></circle>
+  </g>
+  <rect x="554" y="28" width="130" height="246" rx="18" fill="none" stroke="#000" stroke-opacity="0.25"/>
+  <g class="fade" style="animation-delay:0.4s">
+      <rect x="708" y="83" width="112" height="26" rx="13" fill="#f6f8fa" stroke="#1f883d" stroke-opacity="0.7"/>
+      <circle cx="722" cy="96" r="3.5" fill="#1f883d"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+      <text x="733" y="100" class="chip" fill="#1f883d">OPEN TO WORK</text>
+    </g><g class="fade" style="animation-delay:0.55s">
+      <rect x="708" y="119" width="112" height="26" rx="13" fill="#f6f8fa" stroke="#d0d7de" stroke-opacity="1"/>
+      <circle cx="722" cy="132" r="2.5" fill="#656d76"/>
+      <text x="733" y="136" class="chip">FULL-STACK</text>
+    </g><g class="fade" style="animation-delay:0.7s">
+      <rect x="708" y="155" width="112" height="26" rx="13" fill="#f6f8fa" stroke="#d0d7de" stroke-opacity="1"/>
+      <circle cx="722" cy="168" r="2.5" fill="#656d76"/>
+      <text x="733" y="172" class="chip">WEB · MOBILE</text>
+    </g><g class="fade" style="animation-delay:0.85s">
+      <rect x="708" y="191" width="112" height="26" rx="13" fill="#f6f8fa" stroke="#d0d7de" stroke-opacity="1"/>
+      <circle cx="722" cy="204" r="2.5" fill="#656d76"/>
+      <text x="733" y="208" class="chip">PH · UTC+8</text>
+    </g>
 </svg>
