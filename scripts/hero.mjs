@@ -7,8 +7,8 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 const type = JSON.parse(await readFile(new URL("./hero-type.json", import.meta.url)));
 
 const THEMES = {
-  dark: { text: "#e6edf3", soft: "#8b949e", accent: "#3fb27f" },
-  light: { text: "#1f2328", soft: "#59636e", accent: "#1f883d" },
+  dark: { text: "#f5efe6", soft: "#b3a999", accent: "#c9a27e" },
+  light: { text: "#2e2a25", soft: "#8a8176", accent: "#a8835f" },
 };
 
 const W = 850, H = 200;

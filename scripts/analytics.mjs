@@ -62,8 +62,8 @@ const fmtDate = (s) =>
 
 // ---- svg -------------------------------------------------------------------
 const THEMES = {
-  dark: { bg: "#0d1117", panel: "#161b22", border: "#30363d", text: "#e6edf3", muted: "#8b949e", grid: "#21262d", accent: "#3fb27f", accentSoft: "#2ea043", deep: "#1f6f43" },
-  light: { bg: "#ffffff", panel: "#f6f8fa", border: "#d0d7de", text: "#1f2328", muted: "#656d76", grid: "#eaeef2", accent: "#1f883d", accentSoft: "#2da44e", deep: "#1f6f43" },
+  dark: { bg: "#faf7f2", panel: "#f1ebe1", border: "#e5dccd", text: "#2e2a25", muted: "#8a8176", grid: "#ece5d9", accent: "#a8835f", accentSoft: "#c9a27e", deep: "#6f5238" },
+  light: { bg: "#faf7f2", panel: "#f1ebe1", border: "#e5dccd", text: "#2e2a25", muted: "#8a8176", grid: "#ece5d9", accent: "#a8835f", accentSoft: "#c9a27e", deep: "#6f5238" },
 };
 
 const W = 850, H = 420;
