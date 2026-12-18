@@ -35,6 +35,7 @@ const jahaziel = {
     <td width="50%" valign="top">
       <h3>📱 Lakby</h3>
       <p>A travel app for the Philippines. Find places on a map and let <b>AI plan your trip</b>.</p>
+      <p>👤 <b>My role:</b> Creator · Designer<br><sub>I came up with the app and its features, and designed it.</sub></p>
       <p>
         <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular" />
         <img src="https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white" alt="Ionic" />
@@ -48,6 +49,7 @@ const jahaziel = {
     <td width="50%" valign="top">
       <h3>🏠 Tahanan</h3>
       <p>An apartment rental site that shows <b>flood zones and fault lines</b> on a map, so renters know the area is safe.</p>
+      <p>👤 <b>My role:</b> Team Leader · Project Manager · Full-stack Developer · Designer</p>
       <p>
         <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
         <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
