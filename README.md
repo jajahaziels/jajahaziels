@@ -48,7 +48,7 @@ const jahaziel = {
     </td>
     <td width="50%" valign="top">
       <h3>🏠 Tahanan</h3>
-      <p>An apartment rental site that shows <b>flood zones and fault lines</b> on a map, so renters know the area is safe.</p>
+      <p>A map-aware rental platform with <b>admin-verified landlords and listings</b>, so every apartment shows correct, up-to-date details. It layers <b>flood zones, fault lines, barangay boundaries, hospitals and evacuation centers</b> on the map, and includes ID verification, OTP security, PDF contracts, lease tracking, maintenance requests and audit logs.</p>
       <p>👤 <b>My role:</b> Team Leader · Project Manager · Full-stack Developer</p>
       <p>
         <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
