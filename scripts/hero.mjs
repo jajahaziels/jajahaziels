@@ -23,7 +23,7 @@ async function render(t) {
   const L = 48;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="t d">
   <title id="t">Jahaziel Sison</title>
-  <desc id="d">Full-stack web and mobile developer in the Philippines. I build apps that read the map: trip plans, safer rentals, flood zones. Open to junior full-stack, web and mobile roles. An animation shows a girl with glasses coding on a laptop.</desc>
+  <desc id="d">Student in the Philippines, learning to become a software developer. I enjoy building apps with maps, like trip planners and safer rentals. Open to internships and entry-level developer roles. An animation shows a girl with glasses coding on a laptop.</desc>
   <defs><clipPath id="card"><rect width="${W}" height="${H}" rx="14"/></clipPath></defs>
   <g clip-path="url(#card)">
     <rect width="${W}" height="${H}" fill="${t.bg}"/>
