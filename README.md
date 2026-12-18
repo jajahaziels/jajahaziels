@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jajahaziels/jajahaziels/939fb9aa83fc71aced3de1946ab82fe52c1a58ac/assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jajahaziels/jajahaziels/939fb9aa83fc71aced3de1946ab82fe52c1a58ac/assets/hero-light.svg" />
-    <img src="https://raw.githubusercontent.com/jajahaziels/jajahaziels/939fb9aa83fc71aced3de1946ab82fe52c1a58ac/assets/hero-dark.svg" width="100%" alt="Jahaziel Sison, Full-stack Web and Mobile Developer from the Philippines. Angular, Ionic, Node.js, PHP, Python. Open to junior full-stack roles." />
+    <img src="https://raw.githubusercontent.com/jajahaziels/jajahaziels/939fb9aa83fc71aced3de1946ab82fe52c1a58ac/assets/hero-dark.svg" width="100%" alt="Jahaziel Sison, a student in the Philippines learning to become a software developer. Open to internships and entry-level developer roles." />
   </picture>
 </p>
 
@@ -16,11 +16,12 @@
 
 ```ts
 const jahaziel = {
-  role:      "Full-stack Web & Mobile Developer",
+  role:      "Student, aspiring software developer",
   location:  "Philippines 🇵🇭",
   focus:     ["maps & geolocation", "AI-powered features", "apps for local problems"],
   stack:     { front: ["Angular", "Ionic", "TypeScript"], back: ["Node.js", "Express", "PHP"], data: ["MongoDB", "MySQL"] },
-  lookingFor:"Junior Full-stack / Web / Mobile roles",
+  learning:  "full-stack web and mobile development",
+  lookingFor:"internships and entry-level developer roles",
 };
 ```
 
