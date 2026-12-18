@@ -93,12 +93,6 @@ const jahaziel = {
   </picture>
 </p>
 
-## 💬 Dev quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=false" alt="Random dev quote" />
-</p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3fb27f,100:1f6f43&height=110&section=footer" width="100%" alt="" />
 </p>
