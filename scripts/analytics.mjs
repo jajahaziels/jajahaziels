@@ -79,7 +79,6 @@ function render(t) {
       const x = tx0 + k * (tileW + gap);
       return `<g class="fade" style="animation-delay:${k * 120}ms">
       <rect x="${x}" y="${ty}" width="${tileW}" height="${tileH}" rx="10" fill="${t.panel}" stroke="${t.border}"/>
-      <rect x="${x}" y="${ty + 18}" width="3" height="${tileH - 36}" rx="1.5" fill="${t.accent}"/>
       <text x="${x + 18}" y="${ty + 26}" class="lbl">${esc(s.label)}</text>
       <text x="${x + 18}" y="${ty + 56}" class="val">${esc(s.value)}</text>
       <text x="${x + 18}" y="${ty + 74}" class="sub">${esc(s.sub)}</text>
