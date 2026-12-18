@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=11be5b9c" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=d8d32768" />
-    <img src="assets/hero-dark.svg?v=11be5b9c" width="100%" alt="Jahaziel Sison, Full-stack Web and Mobile Developer from the Philippines. Angular, Ionic, Node.js, PHP, Python. Open to junior full-stack roles." />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=37493cd3" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=e3869a4d" />
+    <img src="assets/hero-dark.svg?v=37493cd3" width="100%" alt="Jahaziel Sison, Full-stack Web and Mobile Developer from the Philippines. Angular, Ionic, Node.js, PHP, Python. Open to junior full-stack roles." />
   </picture>
 </p>
 
