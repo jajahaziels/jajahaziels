@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
-    <img src="assets/hero-dark.svg" width="100%" alt="Jahaziel Sison, Full-stack Web and Mobile Developer from the Philippines. Angular, Ionic, Node.js, PHP, Python. Open to junior full-stack roles." />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=11be5b9c" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=d8d32768" />
+    <img src="assets/hero-dark.svg?v=11be5b9c" width="100%" alt="Jahaziel Sison, Full-stack Web and Mobile Developer from the Philippines. Angular, Ionic, Node.js, PHP, Python. Open to junior full-stack roles." />
   </picture>
 </p>
 
@@ -68,9 +68,9 @@ const jahaziel = {
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/analytics-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/analytics-light.svg" />
-    <img src="assets/analytics-dark.svg" width="100%" alt="Contribution analytics: total contributions, streaks, best day and weekly activity over the last 12 months" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/analytics-dark.svg?v=2394e553" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/analytics-light.svg?v=c055b348" />
+    <img src="assets/analytics-dark.svg?v=2394e553" width="100%" alt="Contribution analytics: total contributions, streaks, best day and weekly activity over the last 12 months" />
   </picture>
 </p>
 
@@ -85,9 +85,9 @@ const jahaziel = {
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg" />
-    <img src="assets/snake-dark.svg" width="100%" alt="A snake eating my contribution graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg?v=10e86df6" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/snake-light.svg?v=89559750" />
+    <img src="assets/snake-dark.svg?v=10e86df6" width="100%" alt="A snake eating my contribution graph" />
   </picture>
 </p>
 
