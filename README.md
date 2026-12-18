@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6f43,100:3fb27f&height=190&section=header&text=Jahaziel%20Sison&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20Web%20%26%20Mobile%20Developer%20%C2%B7%20Philippines&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Jahaziel Sison, Full-stack Web & Mobile Developer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6f43,100:3fb27f&height=190&section=header&text=Jahaziel%20Sison&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20Web%20and%20Mobile%20Developer%20%C2%B7%20Philippines&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Jahaziel Sison, Full-stack Web & Mobile Developer" />
 </p>
 
 <p align="center">
