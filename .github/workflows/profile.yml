@@ -25,6 +25,9 @@ jobs:
         with:
           node-version: 22
 
+      - name: Build header
+        run: node scripts/hero.mjs
+
       - name: Build analytics card
         run: node scripts/analytics.mjs
         env:
