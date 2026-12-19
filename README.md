@@ -25,7 +25,7 @@ const jahaziel = {
 };
 ```
 
-## 🚀 Featured projects
+## 👩🏻‍💻 Featured projects
 
 <table>
   <tr>
