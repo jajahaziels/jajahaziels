@@ -25,7 +25,7 @@
   <rect x="0.5" y="0.5" width="849" height="419" rx="14" fill="#faf7f2" stroke="#e5dccd"/>
   <circle cx="38" cy="36" r="5" fill="#a8835f"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
   <text x="52" y="41" class="h">Contribution analytics</text>
-  <text x="820" y="41" text-anchor="end" class="hs">Most active on Fridays · 102 active days · updated Dec 21</text>
+  <text x="820" y="41" text-anchor="end" class="hs">Most active on Fridays · 102 active days · updated Dec 22</text>
   <rect x="30" y="62" width="790" height="96" rx="12" fill="#f1ebe1" stroke="#e5dccd"/><line x1="227.5" x2="227.5" y1="80" y2="140" stroke="#e5dccd"/><line x1="425" x2="425" y1="80" y2="140" stroke="#e5dccd"/><line x1="622.5" x2="622.5" y1="80" y2="140" stroke="#e5dccd"/><g class="fade" style="animation-delay:0ms">
       <text x="52" y="90" class="lbl">CONTRIBUTIONS</text>
       <text x="52" y="122" class="val">368</text>
@@ -34,8 +34,8 @@
     </g><g class="fade" style="animation-delay:120ms">
       <text x="249.5" y="90" class="lbl">CURRENT STREAK</text>
       <text x="249.5" y="122" class="val">4 days</text>
-      <text x="249.5" y="142" class="sub">through Dec 21</text>
-      <rect x="341" y="104" width="7" height="7" rx="2" fill="#ece5d9" stroke="#e5dccd"/><rect x="350" y="104" width="7" height="7" rx="2" fill="#ece5d9" stroke="#e5dccd"/><rect x="359" y="104" width="7" height="7" rx="2" fill="#ece5d9" stroke="#e5dccd"/><rect x="368" y="104" width="7" height="7" rx="2" fill="#ece5d9" stroke="#e5dccd"/><rect x="377" y="104" width="7" height="7" rx="2" fill="#ece5d9" stroke="#e5dccd"/><rect x="386" y="104" width="7" height="7" rx="2" fill="#ece5d9" stroke="#e5dccd"/><rect x="395" y="104" width="7" height="7" rx="2" fill="#ece5d9" stroke="#e5dccd"/><rect x="341" y="114" width="7" height="7" rx="2" fill="#ece5d9" stroke="#e5dccd"/><rect x="350" y="114" width="7" height="7" rx="2" fill="#ece5d9" stroke="#e5dccd"/><rect x="359" y="114" width="7" height="7" rx="2" fill="#ece5d9" stroke="#e5dccd"/><rect x="368" y="114" width="7" height="7" rx="2" fill="#a8835f"/><rect x="377" y="114" width="7" height="7" rx="2" fill="#a8835f"/><rect x="386" y="114" width="7" height="7" rx="2" fill="#a8835f"/><rect x="395" y="114" width="7" height="7" rx="2" fill="#a8835f"/>
+      <text x="249.5" y="142" class="sub">through Dec 22</text>
+      <rect x="341" y="104" width="7" height="7" rx="2" fill="#ece5d9" stroke="#e5dccd"/><rect x="350" y="104" width="7" height="7" rx="2" fill="#ece5d9" stroke="#e5dccd"/><rect x="359" y="104" width="7" height="7" rx="2" fill="#ece5d9" stroke="#e5dccd"/><rect x="368" y="104" width="7" height="7" rx="2" fill="#ece5d9" stroke="#e5dccd"/><rect x="377" y="104" width="7" height="7" rx="2" fill="#ece5d9" stroke="#e5dccd"/><rect x="386" y="104" width="7" height="7" rx="2" fill="#ece5d9" stroke="#e5dccd"/><rect x="395" y="104" width="7" height="7" rx="2" fill="#ece5d9" stroke="#e5dccd"/><rect x="341" y="114" width="7" height="7" rx="2" fill="#ece5d9" stroke="#e5dccd"/><rect x="350" y="114" width="7" height="7" rx="2" fill="#ece5d9" stroke="#e5dccd"/><rect x="359" y="114" width="7" height="7" rx="2" fill="#a8835f"/><rect x="368" y="114" width="7" height="7" rx="2" fill="#a8835f"/><rect x="377" y="114" width="7" height="7" rx="2" fill="#a8835f"/><rect x="386" y="114" width="7" height="7" rx="2" fill="#a8835f"/><rect x="395" y="114" width="7" height="7" rx="2" fill="#ece5d9" stroke="#e5dccd"/>
     </g><g class="fade" style="animation-delay:240ms">
       <text x="447" y="90" class="lbl">LONGEST STREAK</text>
       <text x="447" y="122" class="val">14 days</text>
