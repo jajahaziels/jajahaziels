@@ -31,7 +31,7 @@ const jahaziel = {
   <tr>
     <td width="50%" valign="top">
       <h3>📱 WanderNas</h3>
-      <p>A discovery travel app for the Philippines. Explore destinations with rich details and guides from fellow travelers, then let <b>Nas AI</b> plan your trip and design your own <b>itinerary brochure</b>.</p>
+      <p>A discovery travel app for the Philippines. Explore destinations with detailed information and guides from fellow travelers, then let <b>Nas AI</b> plan your trip and design your own <b>itinerary brochure</b>.</p>
       <p>👤 <b>My role:</b> Team Leader · Project Manager · Full-stack Developer · Designer</p>
       <p>
         <img src="https://img.shields.io/badge/Angular-F1EBE1?style=flat-square&logo=angular&logoColor=A8835F" alt="Angular" />
