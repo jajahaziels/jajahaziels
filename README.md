@@ -3,7 +3,7 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jajahaziels/jajahaziels/c5bd17b440d4e28c9828c69a80a87ae3e6e2f75e/assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jajahaziels/jajahaziels/c5bd17b440d4e28c9828c69a80a87ae3e6e2f75e/assets/hero-light.svg" />
     <img src="https://raw.githubusercontent.com/jajahaziels/jajahaziels/c5bd17b440d4e28c9828c69a80a87ae3e6e2f75e/assets/hero-dark.svg" width="100%" alt="I'm Jahaziel Sison, a student in the Philippines learning to become a software developer. Open to internships and entry-level developer roles." />
-  </picture>
+  </pictu>
 </p>
 
 <p align="left">
