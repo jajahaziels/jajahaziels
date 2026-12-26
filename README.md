@@ -12,7 +12,7 @@
 
 <br>
 
-## 👋 About me
+## 👋 
 
 ```ts
 const jahaziel = {
