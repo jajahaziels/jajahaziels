@@ -1,8 +1,8 @@
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jajahaziels/jajahaziels/dfbad67b0a20c02ad21df6f6e140b703155ad706/assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jajahaziels/jajahaziels/dfbad67b0a20c02ad21df6f6e140b703155ad706/assets/hero-light.svg" />
-    <img src="https://raw.githubusercontent.com/jajahaziels/jajahaziels/dfbad67b0a20c02ad21df6f6e140b703155ad706/assets/hero-dark.svg" width="100%" alt="I'm Jahaziel Sison, a student in the Philippines learning to become a software developer. Open to internships and entry-level developer roles." />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jajahaziels/jajahaziels/3f90f9c60e32c70daba74d3992fed12c77fdd441/assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jajahaziels/jajahaziels/3f90f9c60e32c70daba74d3992fed12c77fdd441/assets/hero-light.svg" />
+    <img src="https://raw.githubusercontent.com/jajahaziels/jajahaziels/3f90f9c60e32c70daba74d3992fed12c77fdd441/assets/hero-dark.svg" width="100%" alt="I'm Jahaziel Sison, a student in the Philippines learning to become a software developer. Open to internships and entry-level developer roles." />
   </picture>
 </p>
 
@@ -69,9 +69,9 @@ const jahaziel = {
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jajahaziels/jajahaziels/dfbad67b0a20c02ad21df6f6e140b703155ad706/assets/analytics-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jajahaziels/jajahaziels/dfbad67b0a20c02ad21df6f6e140b703155ad706/assets/analytics-light.svg" />
-    <img src="https://raw.githubusercontent.com/jajahaziels/jajahaziels/dfbad67b0a20c02ad21df6f6e140b703155ad706/assets/analytics-dark.svg" width="100%" alt="Contribution analytics: total contributions, streaks, best day and weekly activity over the last 12 months" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jajahaziels/jajahaziels/3f90f9c60e32c70daba74d3992fed12c77fdd441/assets/analytics-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jajahaziels/jajahaziels/3f90f9c60e32c70daba74d3992fed12c77fdd441/assets/analytics-light.svg" />
+    <img src="https://raw.githubusercontent.com/jajahaziels/jajahaziels/3f90f9c60e32c70daba74d3992fed12c77fdd441/assets/analytics-dark.svg" width="100%" alt="Contribution analytics: total contributions, streaks, best day and weekly activity over the last 12 months" />
   </picture>
 </p>
 
@@ -86,8 +86,8 @@ const jahaziel = {
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jajahaziels/jajahaziels/dfbad67b0a20c02ad21df6f6e140b703155ad706/assets/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jajahaziels/jajahaziels/dfbad67b0a20c02ad21df6f6e140b703155ad706/assets/snake-light.svg" />
-    <img src="https://raw.githubusercontent.com/jajahaziels/jajahaziels/dfbad67b0a20c02ad21df6f6e140b703155ad706/assets/snake-dark.svg" width="100%" alt="A snake eating my contribution graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jajahaziels/jajahaziels/3f90f9c60e32c70daba74d3992fed12c77fdd441/assets/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jajahaziels/jajahaziels/3f90f9c60e32c70daba74d3992fed12c77fdd441/assets/snake-light.svg" />
+    <img src="https://raw.githubusercontent.com/jajahaziels/jajahaziels/3f90f9c60e32c70daba74d3992fed12c77fdd441/assets/snake-dark.svg" width="100%" alt="A snake eating my contribution graph" />
   </picture>
 </p>
