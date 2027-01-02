@@ -1,5 +1,5 @@
 <p align="left">
-  <picture>
+  <pictu>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jajahaziels/jajahaziels/0c7c17a15840ef9133664a97ba17f36b91bf6026/assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jajahaziels/jajahaziels/0c7c17a15840ef9133664a97ba17f36b91bf6026/assets/hero-light.svg" />
     <img src="https://raw.githubusercontent.com/jajahaziels/jajahaziels/0c7c17a15840ef9133664a97ba17f36b91bf6026/assets/hero-dark.svg" width="100%" alt="I'm Jahaziel Sison, a student in the Philippines learning to become a software developer. Open to internships and entry-level developer roles." />
