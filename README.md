@@ -17,7 +17,7 @@
 ```ts
 const jahaziel = {
   role:      "Student, aspiring software developer",
-  location:  "Philippin 🇵🇭",
+  location:  "Philippines 🇵🇭",
   focus:     ["maps & geolocation", "AI-powered features", "apps for local problems"],
   stack:     { front: ["Angular", "Ionic", "TypeScript"], back: ["Node.js", "Express", "PHP"], data: ["MongoDB", "MySQL"] },
   learning:  "full-stack web and mobile development",
